@@ -11,7 +11,7 @@ optional arguments:
   -pp [PSEUDO_PATH], --pseudo_path [PSEUDO_PATH]
                         Path to psuedo potentials (default: )
   -k [DK_PATH], --dk_path [DK_PATH]
-                        Path to input data. (default: 0.1)
+                         (default: 0.1)
   -qg [DQ_GRID], --dq_grid [DQ_GRID]
   -pk [PSEUDO_KIND], --pseudo_kind [PSEUDO_KIND]
   -q [QUEUE], --queue [QUEUE]
